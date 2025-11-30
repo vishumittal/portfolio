@@ -53,8 +53,8 @@ class AboutTab extends StatelessWidget {
                       textScaleFactor: 2,
                       textAlign: TextAlign.center,
                     ),
-                    onTap: () =>
-                        launch('https://vishumittal.github.io/docs/cv.pdf')),
+                    onTap: () => launch(
+                        'https://vishumittal.github.io/docs/Vaishnavi_Mittal_UIUX_CV_2025.pdf')),
               ),
               SizedBox(
                 height: 30,
@@ -140,6 +140,7 @@ class AboutTab extends StatelessWidget {
                     Constants.CREDIT,
                     'yashk2000',
                   ),
+                  child: null,
                   // child: Text(
                   //   "Made with Flutter",
                   //   textAlign: TextAlign.center,
